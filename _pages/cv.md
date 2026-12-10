@@ -197,6 +197,11 @@ Skills and certifications
 * **Research methods**: EEG and eye-tracking co-registration, surveys, interviews, cued retrospection, ethnography, corpus linguistics, content analysis, multimodal critical discourse analysis, Q methodology
 * **Programming**: Python (NLP, text analysis, data visualization), R (statistical modeling, bibliometrics), JavaScript (front-end, audio and real-time processing, AI integration)
 
+Professional memberships
+======
+* Member, European Society for Translation Studies (EST) (2026–2029)
+* PhD student member, International Association of Translation, Interpreting and Cognition (IATIC), since Nov 2026
+
 Academic and community service
 ======
 * Reviewer, TED Translators

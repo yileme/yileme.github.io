@@ -15,6 +15,14 @@ author_profile: true
 
 <ul class="news-timeline">
   <li>
+    <span class="news-timeline__date">2026 年 12 月</span>
+    <span class="news-timeline__body">成为<a href="https://est-translationstudies.org/"><strong>欧洲翻译研究学会（EST）</strong></a>会员（2026–2029）。</span>
+  </li>
+  <li>
+    <span class="news-timeline__date">2026 年 11 月</span>
+    <span class="news-timeline__body">成为<a href="https://wyx.hnie.edu.cn/info/1042/5456.htm"><strong>翻译传译认知国际联盟（IATIC）</strong></a>博士生会员。</span>
+  </li>
+  <li>
     <span class="news-timeline__date">2026 年 8 月</span>
     <span class="news-timeline__body">在 <a href="https://www.ted.com/profiles/32548752"><strong>TED Translators</strong></a> 的身份由 Linguist 晋升为 <strong>Reviewer</strong>，现可在 CaptionHub 上审校简体中文字幕。</span>
   </li>

@@ -17,6 +17,14 @@ News
 
 <ul class="news-timeline">
   <li>
+    <span class="news-timeline__date">Dec 2026</span>
+    <span class="news-timeline__body">Joined the <a href="https://est-translationstudies.org/"><strong>European Society for Translation Studies (EST)</strong></a> as a member for 2026&ndash;2029.</span>
+  </li>
+  <li>
+    <span class="news-timeline__date">Nov 2026</span>
+    <span class="news-timeline__body">Joined the <a href="https://wyx.hnie.edu.cn/info/1042/5456.htm"><strong>International Association of Translation, Interpreting and Cognition (IATIC)</strong></a> as a PhD student member.</span>
+  </li>
+  <li>
     <span class="news-timeline__date">Aug 2026</span>
     <span class="news-timeline__body">Role at <a href="https://www.ted.com/profiles/32548752"><strong>TED Translators</strong></a> updated from Linguist to <strong>Reviewer</strong>: now eligible to review Simplified Chinese subtitles on CaptionHub.</span>
   </li>

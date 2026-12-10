@@ -197,6 +197,11 @@ redirect_from:
 * **研究方法**：EEG-眼动联采、问卷调查、访谈、提示性回溯、民族志、语料库语言学、内容分析、多模态批判话语分析、Q 方法论
 * **编程**：Python（NLP、文本分析、数据可视化）、R（统计建模、文献计量）、JavaScript（前端、音频与实时处理、AI 集成）
 
+学术团体会员
+======
+* 欧洲翻译研究学会（EST）会员（2026–2029）
+* 翻译传译认知国际联盟（International Association of Translation, Interpreting and Cognition，IATIC）博士生会员（2026 年 11 月起）
+
 学术与社区服务
 ======
 * TED Translators 审校
