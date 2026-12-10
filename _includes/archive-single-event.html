@@ -32,9 +32,7 @@
       </p>
     {% endif %}
 
-    {% if post.collection == 'teaching' and post.description %}
-      <div class="pub-item__abstract" itemprop="description">{{ post.description | markdownify }}</div>
-    {% elsif post.content != empty and post.content != nil %}
+    {% if post.content != empty and post.content != nil %}
       <div class="pub-item__abstract" itemprop="description">{{ post.content | markdownify }}</div>
     {% endif %}
 
