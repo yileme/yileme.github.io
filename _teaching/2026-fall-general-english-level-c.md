@@ -1,5 +1,5 @@
 ---
-title: "Sole Instructor, *General English (Level C)*"
+title: "Course Instructor, *General English (Level C)*"
 collection: teaching
 type: "Postgraduate course"
 permalink: /teaching/2026-fall-general-english-level-c
