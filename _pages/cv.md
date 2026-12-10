@@ -200,7 +200,7 @@ Skills and certifications
 Professional memberships
 ======
 * Member, European Society for Translation Studies (EST) (2026–2029)
-* PhD student member, International Association of Translation, Interpreting and Cognition (IATIC), since Nov 2026
+* PhD student member, [International Association of Translation, Interpreting and Cognition (IATIC)](https://cstic.um.edu.mo/news-and-event/2021/08/%E7%BF%BB%E8%AF%91%E4%BC%A0%E8%AF%91%E8%AE%A4%E7%9F%A5%E5%9B%BD%E9%99%85%E8%81%94%E7%9B%9F%EF%BC%88iatic%EF%BC%89%E6%AD%A3%E5%BC%8F%E6%88%90%E7%AB%8B%EF%BC%81/), since Nov 2026
 
 Academic and community service
 ======

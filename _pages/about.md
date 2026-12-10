@@ -22,7 +22,7 @@ News
   </li>
   <li>
     <span class="news-timeline__date">Nov 2026</span>
-    <span class="news-timeline__body">Joined the <a href="https://wyx.hnie.edu.cn/info/1042/5456.htm"><strong>International Association of Translation, Interpreting and Cognition (IATIC)</strong></a> as a PhD student member.</span>
+    <span class="news-timeline__body">Joined the <a href="https://cstic.um.edu.mo/news-and-event/2021/08/%E7%BF%BB%E8%AF%91%E4%BC%A0%E8%AF%91%E8%AE%A4%E7%9F%A5%E5%9B%BD%E9%99%85%E8%81%94%E7%9B%9F%EF%BC%88iatic%EF%BC%89%E6%AD%A3%E5%BC%8F%E6%88%90%E7%AB%8B%EF%BC%81/"><strong>International Association of Translation, Interpreting and Cognition (IATIC)</strong></a> as a PhD student member.</span>
   </li>
   <li>
     <span class="news-timeline__date">Aug 2026</span>

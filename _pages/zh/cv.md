@@ -200,7 +200,7 @@ redirect_from:
 学术团体会员
 ======
 * 欧洲翻译研究学会（EST）会员（2026–2029）
-* 翻译传译认知国际联盟（International Association of Translation, Interpreting and Cognition，IATIC）博士生会员（2026 年 11 月起）
+* [翻译传译认知国际联盟（International Association of Translation, Interpreting and Cognition，IATIC）](https://cstic.um.edu.mo/news-and-event/2021/08/%E7%BF%BB%E8%AF%91%E4%BC%A0%E8%AF%91%E8%AE%A4%E7%9F%A5%E5%9B%BD%E9%99%85%E8%81%94%E7%9B%9F%EF%BC%88iatic%EF%BC%89%E6%AD%A3%E5%BC%8F%E6%88%90%E7%AB%8B%EF%BC%81/)博士生会员（2026 年 11 月起）
 
 学术与社区服务
 ======
