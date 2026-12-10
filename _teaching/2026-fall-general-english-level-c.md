@@ -11,7 +11,9 @@ location: "Shanghai, China"
 
 I taught 36 master’s and doctoral students from non-English majors, adapting methods from specialist translator training to develop their academic reading and English writing.
 
-* **Collocation and usage.** Taught students to check collocations and word choices against authentic examples and use that evidence to decide whether a remembered phrase or literal translation fits the context.
+The academic writing component covered how to write abstracts and Methods sections, practice inclusive writing, and apply Plain English guidelines. The four thematic units focused on education, gender equality, technology, and environmental protection.
+
+* **Collocation and usage.** Taught students to consult authoritative dictionaries and search corpora for authentic examples, then use that evidence to verify collocations and judge whether a remembered phrase or literal translation fits the context.
 * **Translation error analysis.** Introduced the American Translators Association (ATA) error-classification framework to help students identify and classify errors systematically and write more precise English when translating from Chinese.
 * **Close reading across disciplines.** Guided students to trace how texts build an argument and examine what individual verbs contribute to meaning. Students used those observations to choose more precise verbs in their own writing and to read academic texts across fields.
 * **Formative assessment.** Collected weekly 3-2-1 exit tickets with three takeaways, two remaining questions, and one piece of feedback. I used the responses to adjust the pace and revisit points students were still working through.
