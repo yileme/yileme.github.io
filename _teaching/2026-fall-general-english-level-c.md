@@ -14,11 +14,12 @@ description: >-
 
 * Designed and taught four thematic units for 36 master’s and doctoral students in disciplines other than English, covering education, gender equality, technology, and environmental protection.
 * Delivered instruction in writing abstracts and Methods sections, using inclusive language, and applying Plain English guidelines.
-* Adapted specialist translator-training methods by teaching students to use authoritative dictionaries and authentic corpus examples to verify collocations and usage, including whether recalled phrases and literal translations fit the context.
+* Developed and taught PDCC (Prediction, Dictionary, Corpus, Conclusion), a four-step workflow for verifying collocations, usage, and translation choices in context using authoritative dictionaries and authentic corpus examples.
 * Introduced the American Translators Association (ATA) error classification framework to help students identify and classify errors in Chinese-to-English translation and revise for precision.
 * Guided students in humanistic close reading across disciplines, tracing arguments and analyzing how verbs shape meaning to help students choose more precise verbs in their own writing.
 * Assessed understanding through weekly 3-2-1 exit tickets (three takeaways, two remaining questions, and one piece of feedback) and used responses to adjust pacing and revisit difficult material.
 * Developed and integrated [译了么](https://ylm.life/), a platform for independent translation practice after class and AI-assisted feedback.
+* Uploaded Qingk (氢刻) flashcards after each class for independent spaced review and long-term retention, covering key course points and Chinese–English pairs of lexical chunks and collocations.
 
 <p class="course-quotes__label">Selected student feedback</p>
 
