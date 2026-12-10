@@ -1,7 +1,11 @@
 {% include base_path %}
-{% comment %}Pick the navigation menu matching the current page language.{% endcomment %}
+{% comment %}Use the Chinese menu when the full Chinese site is available.{% endcomment %}
 {% assign nav_links = site.data.navigation.main %}
-{% if page.lang == 'zh' %}{% assign nav_links = site.data.navigation-zh.main %}{% endif %}
+{% assign home_path = '/' %}
+{% if page.lang == 'zh' and site.zh_enabled %}
+  {% assign nav_links = site.data.navigation-zh.main %}
+  {% assign home_path = '/zh/' %}
+{% endif %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
@@ -9,7 +13,7 @@
         <button><span class="navicon"></span></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' or page.url == '/zh/' or page.url == '/zh/index.html' %}selected{% endif %}">
-            <a href="{{ base_path }}/{% if page.lang == 'zh' %}zh/{% endif %}">{{ site.title }}</a>
+            <a href="{{ base_path }}{{ home_path }}">{{ site.title }}</a>
           </li>
           {% for link in nav_links %}
             {% if link.url contains 'http' %}
@@ -21,7 +25,7 @@
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
-          {% if site.zh_enabled %}
+          {% if site.zh_enabled or page.lang-alt %}
           <li id="lang-toggle" class="masthead__menu-item persist tail">
             {% include lang-switch.html %}
           </li>

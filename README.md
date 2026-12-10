@@ -3,7 +3,7 @@
 基于 [Academic Pages](https://github.com/academicpages/academicpages.github.io) 模板的中英双语学术主页。
 Based on the [Academic Pages](https://github.com/academicpages/academicpages.github.io) template, with a custom English/Chinese bilingual setup.
 
-**当前状态：英文版已按 CV 填充完成（主页、简历、论文、报告、教学）；中文版内容已全部就绪，但暂不上线——`_config.yml` 中 `zh_enabled: false`，/zh/ 页面不构建、导航不显示"中文"按钮。重新上线方法见该配置项的注释。**
+**目前英文版和中文教学页可访问。两种语言的教学页可通过导航栏切换。完整中文版的上线方法见 `_config.yml` 中 `zh_enabled` 的注释。**
 
 ---
 
@@ -22,7 +22,7 @@ Based on the [Academic Pages](https://github.com/academicpages/academicpages.git
 
 - 每个页面 front matter 里有 `lang: en` 或 `lang: zh`（英文页面由 `_config.yml` 默认提供，中文页面需显式写 `lang: zh`）。
 - 顶部导航栏右侧的 **中文 / EN** 按钮按“加减 `/zh` 前缀”自动计算对应页面地址，实现语言切换。某页与镜像页地址不对应时，可在该页 front matter 用 `lang-alt: /path/` 手动指定。
-- 顶部导航菜单按页面语言加载：英文 `_data/navigation.yml`，中文 `_data/navigation-zh.yml`。
+- 完整中文版上线后，中文页面使用 `_data/navigation-zh.yml` 中的导航菜单。其余情况下使用 `_data/navigation.yml` 中的英文菜单。
 - 列表页（论文/报告/教学/博客）按 `lang` 过滤：**英文列表只显示非 `zh` 条目，中文列表只显示 `lang: zh` 条目**，因此同一篇论文不会在两个语言下重复出现。
 
 ### 如何让一条内容“双语化”

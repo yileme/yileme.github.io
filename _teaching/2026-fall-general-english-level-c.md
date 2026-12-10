@@ -12,27 +12,34 @@ description: >-
   Integrated academic writing, corpus-based language analysis, close reading, and weekly formative assessment.
 ---
 
-* Designed and taught four thematic units for 36 master’s and doctoral students in disciplines other than English, covering education, gender equality, technology, and environmental protection.
-* Delivered instruction in writing abstracts and Methods sections, using inclusive language, and applying Plain English guidelines.
-* Developed and taught PDCC (Prediction, Dictionary, Corpus, Conclusion), a four-step workflow for verifying collocations, usage, and translation choices in context using authoritative dictionaries and authentic corpus examples.
-* Introduced the American Translators Association (ATA) error classification framework to help students identify and classify errors in Chinese-to-English translation and revise for precision.
-* Guided students in humanistic close reading across disciplines, tracing arguments and analyzing how verbs shape meaning to help students choose more precise verbs in their own writing.
-* Assessed understanding through weekly 3-2-1 exit tickets (three takeaways, two remaining questions, and one piece of feedback) and used responses to adjust pacing and revisit difficult material.
-* Developed and integrated [译了么](https://ylm.life/), a platform for independent translation practice after class and AI-assisted feedback.
-* Uploaded Qingk (氢刻) flashcards after each class for independent spaced review and long-term retention, covering key course points and Chinese–English pairs of lexical chunks and collocations.
+* Designed and independently taught General English to 36 master’s and doctoral students from disciplines other than English. Covered four thematic units (education, gender equality, technology, and environmental protection) and academic English writing, including abstracts, Methods sections, inclusive writing, and Plain English guidelines.
+* Adapted specialist translation training and humanistic close reading for graduate English instruction. Developed PDCC (Prediction, Dictionary, Corpus, Conclusion) to verify language and translation choices against authoritative dictionaries and authentic corpora, and used the American Translators Association (ATA) error framework to guide revision.
+* Used weekly 3-2-1 Exit Tickets to assess learning and adjust instruction. Built [译了么](https://ylm.life/) for AI-assisted translation feedback and shared post-class Qingk (氢刻) spaced-repetition flashcards on course concepts and Chinese–English lexical chunks to support independent study.
 
 <p class="course-quotes__label">Selected student feedback</p>
 
 <blockquote class="course-quote">
-  <p>I’m already making a point of using the PDCC method.</p>
+  <p>From childhood through college, English was the class I hated and dreaded most. The very first lesson was so engaging that it made me excited to learn English again.</p>
 </blockquote>
 
 <blockquote class="course-quote">
-  <p>The language points were really useful. I learned what it means to read closely, and I’ll start paying more attention to my habit of reaching for weak verbs.</p>
+  <p>This is the first time I’ve found English class fun since I took an English enrichment class in third grade ^ ^ Xiong Xiaoyi really knows how to teach!</p>
 </blockquote>
 
 <blockquote class="course-quote">
-  <p>I never managed to grasp how to assess reliability and validity in my research methods class, and I finally got it in English class.</p>
+  <p>You taught so well and showed me a side of English I’d never encountered in all my years at school. I’m already making a point of using the PDCC method. Thank you!</p>
+</blockquote>
+
+<blockquote class="course-quote">
+  <p>The language points we covered were really useful. I learned to read more closely, and I’ll make a point of breaking my habit of relying on weak verbs.</p>
+</blockquote>
+
+<blockquote class="course-quote">
+  <p>I could never get my head around how to assess reliability and validity in the research methods class for my program. I finally got it in English class… T^T</p>
+</blockquote>
+
+<blockquote class="course-quote">
+  <p>I got so much out of today’s class. The software you built is really good.</p>
 </blockquote>
 
 <p class="course-quotes__note">Translated from student feedback, Fall 2026.</p>

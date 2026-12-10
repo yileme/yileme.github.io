@@ -27,8 +27,8 @@ url                      : https://yileme.github.io # e.g. "https://[your GitHub
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "yileme/yileme.github.io"
 
-# 中文版开关：zh_enabled 为 false 时 /zh/ 页面不构建、导航不显示"中文"按钮
-# 重新上线中文版：(1) 把 zh_enabled 改为 true；(2) 从下方 exclude 列表删去 _pages/zh 和 _publications/zh-* 两行；(3) 重启 jekyll
+# zh_enabled 为 false 时，中文栏目索引仅开放教学，导航使用英文菜单。
+# 上线完整中文版时，将 zh_enabled 改为 true，并移除下方 exclude 中的 _pages/zh/* 和 _publications/zh-*。
 zh_enabled               : false
 
 # Site Author - The following control what appear as part of the author content on the side bar.
@@ -189,6 +189,7 @@ include:
   - .htaccess
   - _pages
   - files
+  - teaching.html # 让中文教学索引绕过下方的 _pages/zh/* 排除规则
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -216,8 +217,8 @@ exclude:
   - README
   - tmp
   - vendor
-  # 中文版暂不上线时排除（重新上线时删除下面两行）
-  - _pages/zh
+  # 完整中文版上线时删除下面两行
+  - _pages/zh/*
   - _publications/zh-*
 keep_files:
   - .git
