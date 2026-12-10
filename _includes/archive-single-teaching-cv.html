@@ -2,7 +2,7 @@
 
 {% comment %}
   Teaching entry on the CV page, using the cv-item disclosure pattern:
-  summary = title (role + course) + semester; body = course meta + duty bullets.
+  Show the authored course summary when available and link to the full entry.
 {% endcomment %}
 
 {% if post.id %}
@@ -18,6 +18,11 @@
   </summary>
   <div class="cv-item__body">
     <p class="pub-item__meta">{{ post.type }}{% if post.venue %} · {{ post.venue }}{% endif %}{% if post.location %} · {{ post.location }}{% endif %}</p>
-    {{ post.content | markdownify }}
+    {% if post.description %}
+      {{ post.description | markdownify }}
+      <p><a href="{{ base_path }}{{ post.url }}">{% if post.lang == 'zh' %}课程详情{% else %}Course details{% endif %}</a></p>
+    {% else %}
+      {{ post.content | markdownify }}
+    {% endif %}
   </div>
 </details>
